@@ -1,0 +1,32 @@
+<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Basion Lab</title>
+  <desc id="desc">Independent AI products, native apps, and agent tools.</desc>
+
+  <rect width="1200" height="340" fill="#080B10"/>
+
+  <g opacity="0.12" stroke="#9AA7B4" stroke-width="1">
+    <path d="M0 44.5H1200M0 92.5H1200M0 140.5H1200M0 188.5H1200M0 236.5H1200M0 284.5H1200"/>
+    <path d="M72.5 0V340M168.5 0V340M264.5 0V340M360.5 0V340M456.5 0V340M552.5 0V340M648.5 0V340M744.5 0V340M840.5 0V340M936.5 0V340M1032.5 0V340M1128.5 0V340"/>
+  </g>
+
+  <path d="M72 44H496" stroke="#A6FF78" stroke-width="3"/>
+  <path d="M72 290H1128" stroke="#2A333E"/>
+
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
+    <text x="72" y="78" fill="#A6FF78" font-size="14" letter-spacing="2">FIELD LOG // ACTIVE</text>
+    <text x="72" y="177" fill="#F2F5F7" font-size="78" font-weight="700" letter-spacing="-4">BASION / LAB</text>
+    <text x="76" y="218" fill="#9AA7B4" font-size="18" letter-spacing="1.5">INDEPENDENT AI PRODUCTS · NATIVE APPS · AGENT TOOLS</text>
+
+    <text x="72" y="314" fill="#65717D" font-size="12" letter-spacing="1.5">LAB-01</text>
+    <text x="1031" y="314" fill="#65717D" font-size="12" letter-spacing="1.5">2026 / CN</text>
+
+    <rect x="938" y="57" width="190" height="96" rx="2" stroke="#2A333E"/>
+    <circle cx="964" cy="83" r="5" fill="#A6FF78"/>
+    <text x="980" y="88" fill="#D5DBE1" font-size="13" letter-spacing="1">SHIPPING</text>
+    <text x="962" y="119" fill="#65717D" font-size="12">HERMESPET</text>
+    <text x="962" y="139" fill="#65717D" font-size="12">MOSEN</text>
+
+    <rect x="1092" y="194" width="36" height="36" fill="#A6FF78"/>
+    <text x="1102" y="219" fill="#080B10" font-size="20" font-weight="700">_</text>
+  </g>
+</svg>
