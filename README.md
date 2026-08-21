@@ -20,11 +20,31 @@ I build AI products that feel close to the user — on the desktop, inside the t
 
 [Repository](https://github.com/basionwang-bot/HermesPet) · [Website](https://hermespet.cc) · [Releases](https://github.com/basionwang-bot/HermesPet/releases/latest)
 
+<p align="center">
+  <a href="https://hermespet.cc">
+    <img src="./assets/hermespet-showcase.jpg" width="100%" alt="HermesPet running as an AI desktop companion on a MacBook" />
+  </a>
+</p>
+
+<p align="center">
+  <samp>SPECIMEN 01 / NATIVE macOS / PUBLIC RELEASE</samp>
+</p>
+
 ### `02 / MOSEN` · PRIVATE BUILD
 
 **把手机上的想法，交给 Mac 上的 AI 继续完成。** Mosen 是一套跨设备 AI 工作台，连接移动端的任务与日程，以及电脑上由用户授权的本地 AI 工具；进度和结果会回到用户手边。
 
 [Product preview](https://mosen.hermespet.cc:8443/preview/mosen-link/) · `iPhone + Mac` · `Source closed`
+
+<p align="center">
+  <a href="https://mosen.hermespet.cc:8443/preview/mosen-link/">
+    <img src="./assets/mosen-momo.png" width="260" alt="Momo, the Mosen product mascot, working on a laptop" />
+  </a>
+</p>
+
+<p align="center">
+  <samp>SPECIMEN 02 / CROSS-DEVICE / PRIVATE BUILD</samp>
+</p>
 
 > Mosen 在这里仅作为产品案例展示。源代码、内部架构与私有仓库不公开。
 
