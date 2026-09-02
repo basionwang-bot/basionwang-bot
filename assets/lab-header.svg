@@ -1,32 +1,66 @@
-<svg width="1200" height="340" viewBox="0 0 1200 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Basion Lab</title>
-  <desc id="desc">Independent AI products, native apps, and agent tools.</desc>
+<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Basion AI Systems</title>
+  <desc id="desc">Creator, builder and educator shipping native AI products and agent systems.</desc>
 
-  <rect width="1200" height="340" fill="#080B10"/>
+  <style>
+    :root { --bg: #05070A; --surface: #0A0E14; --grid: #26303A; --text: #F4F7FA; --muted: #7F8C99; --signal: #A6FF78; --alert: #FF3131; }
+    .scan { animation: scan 5s linear infinite; }
+    .pulse { animation: pulse 1.8s ease-in-out infinite; }
+    @keyframes scan { from { transform: translateX(-520px); } to { transform: translateX(1200px); } }
+    @keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .scan, .pulse { animation: none; } }
+  </style>
 
-  <g opacity="0.12" stroke="#9AA7B4" stroke-width="1">
-    <path d="M0 44.5H1200M0 92.5H1200M0 140.5H1200M0 188.5H1200M0 236.5H1200M0 284.5H1200"/>
-    <path d="M72.5 0V340M168.5 0V340M264.5 0V340M360.5 0V340M456.5 0V340M552.5 0V340M648.5 0V340M744.5 0V340M840.5 0V340M936.5 0V340M1032.5 0V340M1128.5 0V340"/>
-  </g>
+  <defs>
+    <linearGradient id="redFade" x1="1080" y1="35" x2="620" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3131" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#FF3131" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="390" rx="2"/></clipPath>
+  </defs>
 
-  <path d="M72 44H496" stroke="#A6FF78" stroke-width="3"/>
-  <path d="M72 290H1128" stroke="#2A333E"/>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="390" fill="var(--bg)"/>
+    <path d="M1200 0V390H670L1050 0H1200Z" fill="url(#redFade)"/>
 
-  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace">
-    <text x="72" y="78" fill="#A6FF78" font-size="14" letter-spacing="2">FIELD LOG // ACTIVE</text>
-    <text x="72" y="177" fill="#F2F5F7" font-size="78" font-weight="700" letter-spacing="-4">BASION / LAB</text>
-    <text x="76" y="218" fill="#9AA7B4" font-size="18" letter-spacing="1.5">INDEPENDENT AI PRODUCTS · NATIVE APPS · AGENT TOOLS</text>
+    <g opacity="0.38" stroke="var(--grid)" stroke-width="1">
+      <path d="M0 48.5H1200M0 96.5H1200M0 144.5H1200M0 192.5H1200M0 240.5H1200M0 288.5H1200M0 336.5H1200"/>
+      <path d="M72.5 0V390M168.5 0V390M264.5 0V390M360.5 0V390M456.5 0V390M552.5 0V390M648.5 0V390M744.5 0V390M840.5 0V390M936.5 0V390M1032.5 0V390M1128.5 0V390"/>
+    </g>
 
-    <text x="72" y="314" fill="#65717D" font-size="12" letter-spacing="1.5">LAB-01</text>
-    <text x="1031" y="314" fill="#65717D" font-size="12" letter-spacing="1.5">2026 / CN</text>
+    <rect class="scan" x="0" y="0" width="360" height="390" fill="url(#redFade)" opacity="0.45"/>
+    <path d="M72 54H458" stroke="var(--signal)" stroke-width="3"/>
+    <path d="M72 326H1128" stroke="var(--grid)"/>
+    <path d="M72 326H344" stroke="var(--alert)" stroke-width="2"/>
 
-    <rect x="938" y="57" width="190" height="96" rx="2" stroke="#2A333E"/>
-    <circle cx="964" cy="83" r="5" fill="#A6FF78"/>
-    <text x="980" y="88" fill="#D5DBE1" font-size="13" letter-spacing="1">SHIPPING</text>
-    <text x="962" y="119" fill="#65717D" font-size="12">HERMESPET</text>
-    <text x="962" y="139" fill="#65717D" font-size="12">MOSEN</text>
+    <g font-family="SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+      <text x="72" y="88" fill="var(--signal)" font-size="14" font-weight="700" letter-spacing="2.4">INDEPENDENT AI COMMAND // ONLINE</text>
+      <text x="66" y="194" fill="var(--text)" font-size="92" font-weight="800" letter-spacing="-6">BASION</text>
+      <text x="72" y="260" fill="var(--muted)" font-size="38" font-weight="600" letter-spacing="5">// AI SYSTEMS</text>
+      <text x="74" y="302" fill="var(--text)" font-size="14" letter-spacing="2.2">CREATOR · BUILDER · EDUCATOR</text>
 
-    <rect x="1092" y="194" width="36" height="36" fill="#A6FF78"/>
-    <text x="1102" y="219" fill="#080B10" font-size="20" font-weight="700">_</text>
+      <g transform="translate(842 77)">
+        <rect width="286" height="193" rx="2" fill="var(--surface)" stroke="var(--grid)"/>
+        <text x="24" y="32" fill="var(--muted)" font-size="11" letter-spacing="2">SYSTEM STATUS</text>
+        <circle class="pulse" cx="28" cy="68" r="5" fill="var(--signal)" filter="url(#glow)"/>
+        <text x="46" y="73" fill="var(--text)" font-size="14" letter-spacing="1.4">HERMESPET</text>
+        <text x="218" y="73" fill="var(--signal)" font-size="11">LIVE</text>
+        <circle class="pulse" cx="28" cy="111" r="5" fill="var(--alert)" filter="url(#glow)"/>
+        <text x="46" y="116" fill="var(--text)" font-size="14" letter-spacing="1.4">MOSEN</text>
+        <text x="202" y="116" fill="var(--alert)" font-size="11">PRIVATE</text>
+        <circle cx="28" cy="154" r="5" fill="var(--muted)"/>
+        <text x="46" y="159" fill="var(--text)" font-size="14" letter-spacing="1.4">HELIOS</text>
+        <text x="194" y="159" fill="var(--muted)" font-size="11">PROTOTYPE</text>
+      </g>
+
+      <text x="72" y="360" fill="var(--muted)" font-size="11" letter-spacing="2">DESKTOP // MOBILE // AGENTS // EDUCATION</text>
+      <text x="1015" y="360" fill="var(--muted)" font-size="11" letter-spacing="2">CN · 2026</text>
+    </g>
+
+    <path d="M0 0H40M0 0V40M1200 0H1160M1200 0V40M0 390H40M0 390V350M1200 390H1160M1200 390V350" stroke="var(--alert)" stroke-width="3"/>
   </g>
 </svg>
