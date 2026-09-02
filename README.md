@@ -81,7 +81,8 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=basionwang-bot&amp;theme=dark&amp;hide_border=true&amp;background=080B10&amp;ring=A6FF78&amp;fire=FF3131&amp;currStreakLabel=A6FF78" width="62%" alt="Basion GitHub contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=basionwang-bot&amp;theme=github_dark" width="49%" alt="Basion GitHub repository statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=basionwang-bot&amp;theme=github_dark&amp;utcOffset=8" width="49%" alt="Basion GitHub productive hours" />
 </p>
 
 ---
