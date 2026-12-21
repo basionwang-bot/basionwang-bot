@@ -54,23 +54,25 @@
 
 <p align="center"><samp>600+ STARS · SWIFT 6 · SWIFTUI · macOS 14+</samp></p>
 
-### MOSEN <sup>`PRIVATE BUILD · ACTIVE`</sup>
+### MOSEN <sup>`OPEN-CORE · SHIPPING`</sup>
 
-**把手机上的想法，交给 Mac 上的 AI 继续完成。** Mosen 是一套跨设备 AI 工作台，连接移动端的任务与日程，以及电脑上由用户授权的本地 AI 工具；进度和结果会回到用户手边。
+**跨端持久化 AI 伙伴工作台 + 自研极速 Agent Harness 与终端 CLI。** Mosen 连接 Web、macOS、Windows、Linux、iOS、Android 与独立电话终端，并开源了新一代洁净室 Agent 内核 [**Mosen Harness**](https://github.com/basionwang-bot/mosen-harness) 与 Monolith Editorial 终端编程工具。
 
 <p align="center">
-  <a href="https://mosen.hermespet.cc:8443/preview/mosen-link/">
-    <img src="./assets/mosen-momo.png" width="280" alt="Momo, the Mosen product mascot, working on a laptop" />
+  <a href="https://github.com/basionwang-bot/mosen-harness">
+    <img src="https://raw.githubusercontent.com/basionwang-bot/mosen-harness/main/docs/hero-banner.png" width="100%" alt="Mosen Harness — Fast TypeScript Agent Harness and Monolith Editorial CLI" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://mosen.hermespet.cc:8443/preview/mosen-link/"><strong>EXPLORE PRODUCT CONCEPT</strong></a>
+  <a href="https://github.com/basionwang-bot/mosen-harness"><strong>MOSEN HARNESS &amp; CLI</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/basionwang-bot/mosen"><strong>MOSEN MAIN REPO</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://basion.wang/mosen/"><strong>VISIT WEBSITE</strong></a>
 </p>
 
-<p align="center"><samp>iPHONE + MAC · CROSS-DEVICE AI · SOURCE CLOSED</samp></p>
-
-> **Public showcase only.** Mosen 在这里仅展示产品理念与公开品牌视觉；源代码、内部架构和私有仓库不公开。
+<p align="center"><samp>APACHE-2.0 · TYPESCRIPT HARNESS V2 · MONOLITH EDITORIAL CLI · CROSS-DEVICE AI</samp></p>
 
 ---
 
@@ -106,6 +108,8 @@
 
 | PROJECT | SIGNAL |
 |:--|:--|
+| [**MOSEN HARNESS**](https://github.com/basionwang-bot/mosen-harness) | Clean-room TypeScript Agent Harness v2 &amp; Monolith Editorial CLI (`15/15` Pass@1, Apache-2.0) |
+| [**MOSEN**](https://github.com/basionwang-bot/mosen) | Cross-device persistent AI partner workspace &amp; open-core edge frameworks |
 | [**HELIOS**](https://github.com/basionwang-bot/helios) | Native macOS terminal built for AI coding agents |
 | [**AGENTFORGE**](https://github.com/basionwang-bot/AgentForge) | Basion 的 AI 小屋与开放实验场 |
 | [**CICALL**](https://github.com/basionwang-bot/cicall) | Terminal-independent runtime for orchestrating CLI agents |
