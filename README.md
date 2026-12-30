@@ -56,23 +56,29 @@
 
 ### MOSEN <sup>`OPEN-CORE · SHIPPING`</sup>
 
-**跨端持久化 AI 伙伴工作台 + 自研极速 Agent Harness 与终端 CLI。** Mosen 连接 Web、macOS、Windows、Linux、iOS、Android 与独立电话终端，并开源了新一代洁净室 Agent 内核 [**Mosen Harness**](https://github.com/basionwang-bot/mosen-harness) 与 Monolith Editorial 终端编程工具。
+**一套真正帮你交付成品的跨端 AI 伙伴操作系统。** Mosen 贯通 Web、macOS、Windows、Linux、iOS、Android 与免 Root 安卓电话副机，支持 6 款本机编程 CLI 零差价接力、12 套原创中文母版真 PPT、一句话上线带 HTTPS 的 3D 光影网站、账号统一邮箱与 5 人家庭共享组，并开源了新一代洁净室 Agent 内核 [**Mosen Harness**](https://github.com/basionwang-bot/mosen-harness) 与端侧核心套件。
 
 <p align="center">
-  <a href="https://github.com/basionwang-bot/mosen-harness">
-    <img src="https://raw.githubusercontent.com/basionwang-bot/mosen-harness/main/docs/hero-banner.png" width="100%" alt="Mosen Harness — Fast TypeScript Agent Harness and Monolith Editorial CLI" />
+  <a href="https://github.com/basionwang-bot/mosen">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/basionwang-bot/mosen/main/assets/hero-zh-dark.webp" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/basionwang-bot/mosen/main/assets/hero-zh-light.webp" />
+      <img src="https://raw.githubusercontent.com/basionwang-bot/mosen/main/assets/hero-zh-dark.webp" width="100%" alt="Mosen — 一套真正帮你交付成品的跨端 AI 伙伴操作系统" />
+    </picture>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/basionwang-bot/mosen-harness"><strong>MOSEN HARNESS &amp; CLI</strong></a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/basionwang-bot/mosen"><strong>MOSEN MAIN REPO</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://basion.wang/mosen/docs/"><strong>OFFICIAL HANDBOOK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/basionwang-bot/mosen-harness"><strong>MOSEN HARNESS &amp; CLI</strong></a>
   &nbsp;·&nbsp;
   <a href="https://basion.wang/mosen/"><strong>VISIT WEBSITE</strong></a>
 </p>
 
-<p align="center"><samp>APACHE-2.0 · TYPESCRIPT HARNESS V2 · MONOLITH EDITORIAL CLI · CROSS-DEVICE AI</samp></p>
+<p align="center"><samp>APACHE-2.0 · MOSEN CODE · 3D SITES · 12-MASTER PPTX · MOSEN PHONE · HARNESS V2</samp></p>
 
 ---
 
@@ -109,7 +115,7 @@
 | PROJECT | SIGNAL |
 |:--|:--|
 | [**MOSEN HARNESS**](https://github.com/basionwang-bot/mosen-harness) | Clean-room TypeScript Agent Harness v2 &amp; Monolith Editorial CLI (`15/15` Pass@1, Apache-2.0) |
-| [**MOSEN**](https://github.com/basionwang-bot/mosen) | Cross-device persistent AI partner workspace &amp; open-core edge frameworks |
+| [**MOSEN**](https://github.com/basionwang-bot/mosen) | Cross-device AI partner OS: Mosen Code, 3D Sites, 12-Master PPTX, Rootless AI Phone &amp; Open-Core edge kits |
 | [**HELIOS**](https://github.com/basionwang-bot/helios) | Native macOS terminal built for AI coding agents |
 | [**AGENTFORGE**](https://github.com/basionwang-bot/AgentForge) | Basion 的 AI 小屋与开放实验场 |
 | [**CICALL**](https://github.com/basionwang-bot/cicall) | Terminal-independent runtime for orchestrating CLI agents |
